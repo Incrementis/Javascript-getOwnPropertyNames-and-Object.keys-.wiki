@@ -93,7 +93,29 @@ console.log(Object.getOwnPropertyNames(myObject));
 ```
 
 ## Content
+The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-getOwnPropertyNames-and-Object.keys-/blob/master/wiki_images/Figure1.gif)
 
+* First 🅱️utton allows to load a file. In this case it should be the "**keys.txt**" 
 
-STILL IN WORK!
+* 🅱️ utton "_LOAD_" loads the pre prepared content of the file "**keys.txt**"
+
+* 🅱️ utton "_REFRESH_" reloads the current web page
+
+* 🅱️ utton "_SHOW ALL_" uses _**Object​.get​OwnProperty​Names**_ to show in area "_myInstance Keys_" the properties of the instance _**myInstance**_ which were set by loading the file "**keys.txt**"
+
+* 🅱️ utton "_SHOW PARTLY_" uses _**Objec.keys**_ 
+
+### File keys.txt
+* Within the file every row is a property.
+
+* The first colum describes if the property is defined directly or in protoytpe.
+
+* Second column describes the name of the property.
+
+* Third column describes the value of the property.
+
+* Fourth column is only needed if the property is not defined in prototype and defines the enumerability.
+
+To use the project just download the files and execute "**index.html**". Note that all files(folder "**wiki_images**") should be placed in the same folder so that the functionality of the code is guaranteed.
