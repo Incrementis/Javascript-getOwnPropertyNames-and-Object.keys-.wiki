@@ -105,7 +105,7 @@ The user interaction part could look like the content as seen below by starting 
 
 * 🅱️ utton "_SHOW ALL_" uses _**Object​.get​OwnProperty​Names**_ to show in area "_myInstance Keys_" the properties of the instance _**myInstance**_ which were set by loading the file "**keys.txt**"
 
-* 🅱️ utton "_SHOW PARTLY_" uses _**Objec.keys**_ 
+* 🅱️ utton "_SHOW PARTLY_" uses _**Object.keys**_ 
 
 ### File keys.txt
 * Within the file every row is a property.
