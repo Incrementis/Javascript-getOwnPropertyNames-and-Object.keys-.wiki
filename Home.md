@@ -59,7 +59,7 @@ console.log(Object.getOwnPropertyNames(myObject));
 
 🔖 A difference between both methods is that _**Objec.keys**_ should not return non enumerable properties.
 This could be set to _**true**_ or _**false**_ with e.g. the javascript method [_**Object​.define​Property**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty).
-A use for such feature could be the desire to define which properties are iterable when e.g. using an [_**for...in loop**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Statements/for...in).
+A use for such feature could be the desire to define which properties are iterable when e.g. using a [_**for...in loop**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Statements/for...in).
 
 A third code snippet follows based on the second one:
 
