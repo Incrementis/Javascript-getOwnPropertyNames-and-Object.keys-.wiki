@@ -110,7 +110,7 @@ The user interaction part could look like the content as seen below by starting 
 ### File keys.txt
 * Within the file every row is a property.
 
-* The first colum describes if the property is defined directly or in protoytpe.
+* The first column describes if the property is defined directly or in protoytpe.
 
 * Second column describes the name of the property.
 
